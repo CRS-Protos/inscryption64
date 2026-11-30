@@ -22,5 +22,5 @@ Hack partially based on [this blog post](https://m0rekz.github.io/blogspot/unity
 ## How to check if you're running x64 or x86
 1. go to task manager
 2. right click on inscryption.exe and click "go to details"
-3. The program should look like the picture as seen below, where the program should say 64-bit instead of 32-bit.
+3. After installing the hack, the program should look like the picture as seen below, where the program should say 64-bit instead of 32-bit.
 <img width="738" height="32" alt="Screenshot_103censored" src="https://github.com/user-attachments/assets/c41195ef-3551-4cb4-b137-7e6934dccc36" />
