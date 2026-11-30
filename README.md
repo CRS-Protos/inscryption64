@@ -1,6 +1,8 @@
 # Inscryption64 hack
 If you install too many mods, your game may crash because of a ram allocation error. This is because Inscryption is a 32-bit program, which means it can only allocate up to 4 gigabytes of ram. This hack turns Inscryption into a x64 game, meaning you no longer have a 4gb ram ceiling.
 
+The ram ceiling is only on pc steam builds of the game. If you have the xbox game pass for pc, you will not have this problem.
+
 ## DISCLAIMER
 THIS GAME DOES NOT CONTAIN ANY INSCRYPTION ASSETS.
 
